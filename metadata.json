@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Id": "com.custom.tipu.day",
+        "Name": "Tipu Day",
+        "Description": "Custom day  widget",
+        "Category": "Date and Time",
+        "Version": "1.0",
+        "Icon": "",
+        "Authors": [
+            {
+                "Name": "Tipu",
+                "Email": "tipu@localhost"
+            }
+        ]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
